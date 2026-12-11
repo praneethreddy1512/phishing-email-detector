@@ -32,7 +32,7 @@ You don't need any other setup: no database, no API keys and no `.env` file.
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/<your-username>/phishing-email-detector.git
+git clone https://github.com/praneethreddy1512/phishing-email-detector.git
 cd phishing-email-detector
 ```
 
